@@ -46,12 +46,16 @@ TrollStore, or your own certificate before installing.
 
 | App | IPA | Architecture | Size | SHA-256 |
 | --- | --- | --- | ---: | --- |
-| Terminus | [Terminus-iphone18,4-unsigned.ipa](https://github.com/Cheese333334/terminus-iphone-air/releases/latest/download/Terminus-iphone18,4-unsigned.ipa) | arm64 | 95,153,100 bytes | `8c40313dccfb8b9747a260107ebbe396eb72df464ac1ffb2c3e6f51bc16db325` |
-| Demo | [Demo-iphone18,4-unsigned.ipa](https://github.com/Cheese333334/terminus-iphone-air/releases/latest/download/Demo-iphone18,4-unsigned.ipa) | arm64e | 95,235,162 bytes | `55e3423079fc521476fbad4e3c1ed9ee7d5f87ce3f1d386b385fea12895f48f6` |
+| Terminus | [Terminus-iphone18.4-unsigned.ipa](https://github.com/Cheese333334/terminus-iphone-air/releases/latest/download/Terminus-iphone18.4-unsigned.ipa) | arm64 | 95,153,100 bytes | `8c40313dccfb8b9747a260107ebbe396eb72df464ac1ffb2c3e6f51bc16db325` |
+| Demo | [Demo-iphone18.4-unsigned.ipa](https://github.com/Cheese333334/terminus-iphone-air/releases/latest/download/Demo-iphone18.4-unsigned.ipa) | arm64e | 95,235,162 bytes | `55e3423079fc521476fbad4e3c1ed9ee7d5f87ce3f1d386b385fea12895f48f6` |
 
 - Bundle IDs: `com.0xjohnny.Terminus` and `com.forcequit.demo` — they can be
   installed side by side.
 - Both IPAs bundle all four iPhone Air kernelcaches and all seven HWX templates.
+- GitHub's release uploader replaces the comma in `iphone18,4` with a dot, so
+  the release assets are named `Terminus-iphone18.4-unsigned.ipa` and
+  `Demo-iphone18.4-unsigned.ipa`. The bytes and SHA-256 values are identical to
+  the local artifacts named with a comma.
 - See [SHA256SUMS.txt](SHA256SUMS.txt) for checksums of every file in this repository.
 
 > [!WARNING]
@@ -64,7 +68,7 @@ TrollStore, or your own certificate before installing.
 ### Terminus (kernel read/write self-test)
 
 1. Confirm the device is an iPhone Air on one of the four builds above.
-2. Re-sign and install [Terminus-iphone18,4-unsigned.ipa](https://github.com/Cheese333334/terminus-iphone-air/releases/latest/download/Terminus-iphone18,4-unsigned.ipa).
+2. Re-sign and install [Terminus-iphone18.4-unsigned.ipa](https://github.com/Cheese333334/terminus-iphone-air/releases/latest/download/Terminus-iphone18.4-unsigned.ipa).
 3. Open **Terminus** and tap **RUN TESTS** (or launch with `--auto`).
 4. A successful run goes through `KASLR RESOLVED`, `KRW PROOF PASS` /
    kernel I/O conformance and ends with `PASS`.
@@ -72,7 +76,7 @@ TrollStore, or your own certificate before installing.
 
 ### Demo (SpringBoard RemoteCall overlay)
 
-1. Re-sign and install [Demo-iphone18,4-unsigned.ipa](https://github.com/Cheese333334/terminus-iphone-air/releases/latest/download/Demo-iphone18,4-unsigned.ipa).
+1. Re-sign and install [Demo-iphone18.4-unsigned.ipa](https://github.com/Cheese333334/terminus-iphone-air/releases/latest/download/Demo-iphone18.4-unsigned.ipa).
 2. Open **Demo** and tap **do it**. Keep the app in the foreground until it
    suspends itself and exits.
 3. On success a `revealer_squircle.png` overlay is installed in SpringBoard.
